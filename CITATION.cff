@@ -6,7 +6,7 @@ message: "If you use these materials, please cite the Zenodo record."
 type: software
 authors:
   - given-names: Artem
-    family-names: Oktyabrev
+    family-names: Oktiabrev
     email: aoktyabrev@gmail.com
     orcid: "https://orcid.org/0009-0003-3626-2002"
 abstract: >-

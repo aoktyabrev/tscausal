@@ -200,7 +200,7 @@ DOI and always resolves to the latest version. In a paper, cite the version DOI 
 
 ```bibtex
 @software{oktyabrev_tscausal_2026,
-  author    = {Oktyabrev, Artem},
+  author    = {Oktiabrev, Artem},
   title     = {tscausal: time-symmetric process matrices without selection},
   year      = {2026},
   publisher = {Zenodo},
